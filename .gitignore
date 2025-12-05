@@ -1,0 +1,5 @@
+data/*.csv
+data/*.lock
+.Rproj.user
+.Rhistory
+.RData
